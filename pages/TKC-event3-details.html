@@ -374,25 +374,25 @@
             .info dt { font-weight: 600; color: var(--muted); }
 
 
-                      /* ══════════════════════════════════════
+                            /* ══════════════════════════════════════
                 MOBILE / TABLET FIXES
-                ══════════════════════════════════════*/
+                ══════════════════════════════════════ */
                 @media (max-width: 768px) {
 
-                /* Three phases: stack in one column 
+                /* Three phases: stack in one column */
                 .timeline { grid-template-columns: minmax(0, 1fr); }
                 .phase { padding-right: 0; margin-bottom: 20px; }
                 .phase h3 { font-size: 1.6rem; }
 
-                /* About: one column 
+                /* About: one column */
                 .about .cols { grid-template-columns: minmax(0, 1fr); gap: 0; }
 
-                /* Details: label on top, value below 
+                /* Details: label on top, value below */
                 .info dl { grid-template-columns: minmax(0, 1fr); }
                 .info dt { border-bottom: none; padding-bottom: 0; }
                 .info dd { overflow-wrap: anywhere; }
 
-                /* Featured event card (the gold date block + text) 
+                /* Featured event card (the gold date block + text) */
                 #upcoming { padding: var(--space-2xl) var(--space-md); }
 
                 .event-featured { grid-template-columns: minmax(0, 1fr); }
@@ -408,14 +408,14 @@
                 .event-featured-body h2,
                 .event-featured-body p { overflow-wrap: anywhere; }
 
-                /* Event list cards 
+                /* Event list cards */
                 .event-list-card {
                     grid-template-columns: minmax(0, 1fr);
                     gap: var(--space-sm);
                     padding: var(--space-md);
                 }
                 .event-list-date { text-align: left; }
-                }  
+                }
 
                /* <!-- ===================== START: COPY THIS <style> BLOCK ===================== -->
 
@@ -533,85 +533,13 @@
                 #latest-update .lu-chips span { padding: 6px 14px; border: 1px solid #3A3A3A; border-radius: 999px; font-family: 'Space Mono', monospace; font-size: 13px; color: #D9D9D9; }
                 #latest-update .lu-tags { flex: 0 1 360px; display: flex; flex-wrap: wrap; gap: 8px 16px; font-family: 'Space Mono', monospace; font-size: 13px; color: #A0A0A0; }
 
-               /* @media (max-width: 768px) {
+                @media (max-width: 768px) {
                     #latest-update { margin-top: 32px; padding: 56px 0 64px; }
                     #latest-update .lu-grid { gap: 40px; }
                     #latest-update .lu-thanks { margin-top: 48px; }
                 }
                     .phase a.iot-link { color: #C9A84C; }
-                    .phase a.iot-link:hover { color: #F0D58A; }*/
-
-                /* ===== RESPONSIVE ===== */
-                /* Large screens */
-                @media (min-width:1500px){
-                .wrap{max-width:1320px}
-                body{font-size:1.06rem}
-                }
-                /* Tablet landscape / small laptop */
-                @media (max-width:1024px){
-                .hero .wrap{gap:40px}
-                .podium{gap:12px}
-                .book{padding:34px}
-                }
-                /* Tablet portrait */
-                @media (max-width:860px){
-                section{padding:68px 0}
-                .hero .wrap{grid-template-columns:1fr}
-                .frame{max-width:560px;margin:0 auto;width:100%}
-                .frame::before{inset:12px -10px -12px 10px}
-                .badge{right:-6px}
-                .counters .wrap{grid-template-columns:repeat(3,1fr)}
-                .c{border-bottom:1px solid var(--line)}
-                .c:nth-child(3){border-right:0}
-                .c:nth-child(n+4){border-bottom:0}
-                }
-                /* Phones */
-                @media (max-width:640px){
-                .wrap{padding-left:max(18px,env(safe-area-inset-left));padding-right:max(18px,env(safe-area-inset-right))}
-                nav .wrap{height:auto;flex-direction:column;gap:10px;padding-top:12px;padding-bottom:10px}
-                nav ul{width:100%;justify-content:center;gap:4px 18px}
-                nav a{font-size:.82rem}
-                .ticker span{margin:0 14px;font-size:.68rem}
-                .hero{padding:44px 0 50px}
-                h1{font-size:clamp(2.6rem,13vw,3.6rem)}
-                .sub{font-size:1.02rem}
-                .btns .btn{flex:1 1 100%;text-align:center}
-                .frame .img{transform:none}
-                .frame::before{inset:10px -6px -10px 6px}
-                .badge{right:-4px;top:-14px;font-size:.62rem;padding:8px 12px}
-                section{padding:56px 0}
-                h2{margin-bottom:28px}
-                .counters .wrap{grid-template-columns:repeat(2,1fr)}
-                .c{padding:26px 8px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
-                .c:nth-child(2n){border-right:0}
-                .c:nth-child(3){border-right:1px solid var(--line)}
-                .c:nth-child(5){grid-column:1/-1;border-right:0;border-bottom:0}
-                .videos{grid-template-columns:1fr}
-                .medal.gold{padding:44px 20px}
-                .embed{margin-top:34px}
-                .book{padding:28px 20px}
-                .book h3{font-size:1.6rem}
-                }
-                /* Very small phones */
-                @media (max-width:360px){
-                nav a{font-size:.74rem}
-                .play{width:46px;height:46px}
-                .video{padding:16px;gap:12px}
-                }
-                /* Landscape phones: avoid giant hero */
-                @media (max-height:480px) and (orientation:landscape){
-                .hero{padding:32px 0}
-                h1{font-size:2.4rem}
-                }
-                /* Touch devices: no sticky hover states */
-                @media (hover:none){
-                .medal:hover,.video:hover,.phase:hover{transform:none}
-                }
-
-                @media (prefers-reduced-motion:reduce){
-                *{animation:none!important;transition:none!important}
-                h1 .l,.sub,.btns,.frame,.rv{opacity:1!important;transform:none!important}
-                }
+                    .phase a.iot-link:hover { color: #F0D58A; }
 
     </style>
 </head>
@@ -659,209 +587,110 @@
             </div>
         </div>
 
-        
-            <header class="hero">
-            <div class="wrap">
-                <div>
-                <span class="mono tag-line">Program STI 100³ 2026</span>
-                <h1><span class="l">Young</span><span class="l">Innovators</span><span class="l">Take the Stage.</span></h1>
-                <p class="sub">34 students. 7 ideas. One pitch challenge. Where school students build real IoT &amp; AI solutions.</p>
-                <div class="btns">
-                    <a class="btn" href="#videos">▶ Watch the pitches</a>
-                    <a class="btn o" href="#results">See the winners</a>
-                </div>
-                </div>
-                <div class="frame">
-                <span class="badge">Kolej Tunku Kurshiah</span>
-                <div class="img">
-                    <!-- Save your poster/banner as poster.jpg next to this file -->
-                    <img src="poster.jpg" alt="IoTeams Discovery 2026 at Kolej Tunku Kurshiah">
-                </div>
-                </div>
-            </div>
-            </header>
+                <!-- FOOTER -->
+                <footer id="footer">
+                    <div class="footer-inner">
 
-            <div class="counters">
-            <div class="wrap">
-                <div class="c"><b data-n="34">0</b><span class="mono">Students</span></div>
-                <div class="c"><b data-n="38">0</b><span class="mono">Facilitators</span></div>
-                <div class="c"><b data-n="7">0</b><span class="mono">Teams</span></div>
-                <div class="c"><b data-n="9">0</b><span class="mono">Jury</span></div>
-                <div class="c"><b data-n="6">0</b><span class="mono">Weeks</span></div>
-            </div>
-            </div>
+                    <!-- Brand + tagline -->
+                    <div class="footer-brand">
+                        <a href="../index.html" class="footer-logo">
+                        <img src="https://zxfinszfbnmatwamahyf.supabase.co/storage/v1/object/public/ioteams-media/icons/IoTeams_Logo_transparent.png"
+                        alt="IoTeams KICT Logo"
+                        style="height:72px; width:auto; object-fit:contain; background: transparent;">
+                        </a>
+                        <p class="footer-tagline">Building the Future of IoT Together.</p>
+                        <div class="footer-social">
+                        <a href="https://www.instagram.com/ioteams.kict?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="https://www.facebook.com/profile.php?id=61565885109209" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="https://www.tiktok.com/@ioteamskict?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener noreferrer" aria-label="Tiktok"><i class="bi bi-tiktok"></i></a>
+                        <a href="http://www.youtube.com/@IoTeamsKICT" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                        </div>
+                    </div>
 
-            <section id="journey">
-            <div class="wrap">
-                <span class="mono tag-line rv">The journey</span>
-                <h2 class="rv">Learn. Create. <em>Pitch.</em></h2>
-                <div class="journey">
-                <div class="j rv"><div class="dot">🔍</div><h3>Explore</h3><span class="mono">15 Oct</span><p>Met 7 real IoT &amp; AI projects at KICT, IIUM.</p></div>
-                <div class="j rv d1"><div class="dot">🛠️</div><h3>Create</h3><span class="mono">14 Nov</span><p>Redesigned them to solve problems at school.</p></div>
-                <div class="j rv d2"><div class="dot">🎤</div><h3>Pitch</h3><span class="mono">24 – 27 Nov</span><p>Poster + 5-minute video, judged by IIUM, USIM &amp; MBOT.</p></div>
-                </div>
-            </div>
-            </section>
+                    <!-- Nav links -->
+                    <div class="footer-links">
+                        <h6>Pages</h6>
+                        <ul class="footer-nav">
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="our-story.html">Our Story</a></li>
+                        <li><a href="programmes.html">Projects</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        </ul>
+                    </div>
 
-            <section id="results" style="background:rgba(18,18,18,.85);border-block:1px solid var(--line)">
-            <div class="wrap">
-                <span class="mono tag-line rv">Results</span>
-                <h2 class="rv">And the winner <em>is…</em></h2>
-                <div class="podium">
-                <div class="medal rv d1"><div class="em">🥈</div><h3>LENA 2.0</h3><div class="mono">1st Runner Up</div></div>
-                <div class="medal gold rv"><div class="em">🥇</div><h3>TKC FloodGuard 360</h3><div class="mono">Champion</div></div>
-                <div class="medal rv d2"><div class="em">🥉</div><h3>REVORA</h3><div class="mono">2nd Runner Up</div></div>
-                </div>
-                <div class="consol rv">
-                <span class="mono">🎖️ Consolation</span>
-                <span class="pill">TKCPLANT.CTRL</span><span class="pill">iTKC</span><span class="pill">TKCCTV</span><span class="pill">TKC HYDROVIA</span>
-                </div>
-            </div>
-            </section>
+                    <!-- Contact info -->
+                    <div class="footer-contact">
+                        <h6>Got questions? We don't bite.</h6>
+                        <p>Reach out anytime — whether you want to join, collaborate, or just say hello. We reply within 48 hours.</p>
+                        <ul class="footer-contact-list">
+                        <li>
+                            <i class="bi bi-geo-alt"></i>
+                            <span>Kulliyyah of ICT (KICT), IIUM Gombak, Kuala Lumpur</span>
+                        </li>
+                        <li>
+                            <i class="bi bi-envelope"></i>
+                            <a href="mailto:ioteamskict@gmail.com">ioteamskict@gmail.com</a>
+                        </li>
+                        </ul>
+                    </div>
 
-            <section id="videos">
-            <div class="wrap">
-                <span class="mono tag-line rv">Watch</span>
-                <h2 class="rv">Hear it from <em>the students.</em></h2>
-                <div class="videos">
-                <a class="video rv" href="https://vt.tiktok.com/ZSshxRu88/" target="_blank" rel="noopener"><span class="play">▶</span><div><h3>TKC FloodGuard 360</h3><p>Flood early warning</p></div></a>
-                <a class="video rv d1" href="https://vt.tiktok.com/ZSshxrq8R/" target="_blank" rel="noopener"><span class="play">▶</span><div><h3>LENA 2.0</h3><p>AI for emotional wellbeing</p></div></a>
-                <a class="video rv d2" href="https://vt.tiktok.com/ZSshxLH39/" target="_blank" rel="noopener"><span class="play">▶</span><div><h3>REVORA</h3><p>Home stroke rehabilitation</p></div></a>
-                <a class="video rv" href="https://vt.tiktok.com/ZSshxkbLF/" target="_blank" rel="noopener"><span class="play">▶</span><div><h3>TKCPLANT.CTRL</h3><p>Smart agriculture</p></div></a>
-                <a class="video rv d1" href="https://vt.tiktok.com/ZSshxe7MA/" target="_blank" rel="noopener"><span class="play">▶</span><div><h3>TKC HYDROVIA</h3><p>Water quality monitoring</p></div></a>
-                <a class="video rv d2" href="https://vt.tiktok.com/ZSsh9KJhC/" target="_blank" rel="noopener"><span class="play">▶</span><div><h3>TKCCTV</h3><p>Facial recognition for school security</p></div></a>
-                <a class="video rv" href="https://vt.tiktok.com/ZSshQNajj/" target="_blank" rel="noopener"><span class="play">▶</span><div><h3>iTKC</h3><p>Smart assessment</p></div></a>
-                </div>
-                <div class="embed rv">
-                <iframe src="https://www.youtube.com/embed/uYzls843Y2Y" title="YIPC 2026 Closing and Awards Ceremony" loading="lazy" allowfullscreen></iframe>
-                </div>
-                <p class="mono rv" style="text-align:center;margin-top:14px;color:var(--muted)">Closing &amp; Awards Ceremony · Full replay</p>
-            </div>
-            </section>
+                    </div>
+                    <div class="footer-bottom">
+                    <p class="footer-copy">&copy; 2025 IoTeams IIUM. All rights reserved.</p>
+                    <p style="font-family:var(--font-mono); font-size:var(--fs-xs); color:var(--white-muted);">
+                        IIUM Gombak · Kuala Lumpur · Malaysia
+                    </p>
+                    </div>
+                </footer>
 
-            <section style="padding-top:0">
-            <div class="wrap">
-                <div class="book rv">
-                <div class="cover">From Curiosity to STEM Innovation</div>
-                <div>
-                    <span class="mono tag-line">The book</span>
-                    <h3>Take the framework home.</h3>
-                    <p>Our full journey, plus a seven-stage STEM framework any school or university can adapt.</p>
-                </div>
-                </div>
-                <p class="thanks rv" style="margin-top:50px">With thanks to <b>MOSTI</b>, <b>MBOT</b>, <b>Kolej Tunku Kurshiah</b>, <b>KICT</b>, our jury, <b>Silverseeds Lab Network</b>, and every IoTeams mentor and committee member.</p>
-            </div>
-            </section>
-
-
-
-
-
-
-        <!-- FOOTER -->
-        <footer id="footer">
-            <div class="footer-inner">
-
-            <!-- Brand + tagline -->
-            <div class="footer-brand">
-                <a href="../index.html" class="footer-logo">
-                <img src="https://zxfinszfbnmatwamahyf.supabase.co/storage/v1/object/public/ioteams-media/icons/IoTeams_Logo_transparent.png"
-                alt="IoTeams KICT Logo"
-                style="height:72px; width:auto; object-fit:contain; background: transparent;">
+                <a href="#" id="scroll-top" aria-label="Scroll to top">
+                    <i class="bi bi-arrow-up-short"></i>
                 </a>
-                <p class="footer-tagline">Building the Future of IoT Together.</p>
-                <div class="footer-social">
-                <a href="https://www.instagram.com/ioteams.kict?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
-                <a href="https://www.facebook.com/profile.php?id=61565885109209" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
-                <a href="https://www.tiktok.com/@ioteamskict?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener noreferrer" aria-label="Tiktok"><i class="bi bi-tiktok"></i></a>
-                <a href="http://www.youtube.com/@IoTeamsKICT" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+
+                <div id="preloader">
+                    <div class="preloader-inner">
+                    <span class="bracket">[</span>
+                    <span class="preloader-dot"></span>
+                    <span class="preloader-dot"></span>
+                    <span class="preloader-dot"></span>
+                    <span class="bracket">]</span>
+                    </div>
                 </div>
-            </div>
 
-            <!-- Nav links -->
-            <div class="footer-links">
-                <h6>Pages</h6>
-                <ul class="footer-nav">
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="our-story.html">Our Story</a></li>
-                <li><a href="programmes.html">Projects</a></li>
-                <li><a href="events.html">Events</a></li>
-                <li><a href="gallery.html">Gallery</a></li>
-                <li><a href="blog.html">Blog</a></li>
-                </ul>
-            </div>
+                <!-- Scripts -->
+                <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script> 
+                <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+                <script src="../assets/js/main.js"></script>
 
-            <!-- Contact info -->
-            <div class="footer-contact">
-                <h6>Got questions? We don't bite.</h6>
-                <p>Reach out anytime — whether you want to join, collaborate, or just say hello. We reply within 48 hours.</p>
-                <ul class="footer-contact-list">
-                <li>
-                    <i class="bi bi-geo-alt"></i>
-                    <span>Kulliyyah of ICT (KICT), IIUM Gombak, Kuala Lumpur</span>
-                </li>
-                <li>
-                    <i class="bi bi-envelope"></i>
-                    <a href="mailto:ioteamskict@gmail.com">ioteamskict@gmail.com</a>
-                </li>
-                </ul>
-            </div>
+                <!-- Events page specific JS — filter functionality -->
+                <script>
+                    // Filter buttons
+                    const filterBtns = document.querySelectorAll('.filter-btn');
+                    const eventCards = document.querySelectorAll('.event-list-card, .event-featured, .event-compact-card');
 
-            </div>
-            <div class="footer-bottom">
-            <p class="footer-copy">&copy; 2025 IoTeams IIUM. All rights reserved.</p>
-            <p style="font-family:var(--font-mono); font-size:var(--fs-xs); color:var(--white-muted);">
-                IIUM Gombak · Kuala Lumpur · Malaysia
-            </p>
-            </div>
-        </footer>
+                    filterBtns.forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        // Update active button
+                        filterBtns.forEach(b => b.classList.remove('active'));
+                        btn.classList.add('active');
 
-        <a href="#" id="scroll-top" aria-label="Scroll to top">
-            <i class="bi bi-arrow-up-short"></i>
-        </a>
+                        const filter = btn.dataset.filter;
 
-        <div id="preloader">
-            <div class="preloader-inner">
-            <span class="bracket">[</span>
-            <span class="preloader-dot"></span>
-            <span class="preloader-dot"></span>
-            <span class="preloader-dot"></span>
-            <span class="bracket">]</span>
-            </div>
-        </div>
+                        // Show/hide event cards
+                        eventCards.forEach(card => {
+                        const category = card.dataset.category;
+                        if (filter === 'all' || category === filter) {
+                            card.style.display = '';
+                            card.style.opacity = '1';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                        });
+                    });
+                    });
+                </script>
 
-        <!-- Scripts -->
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script> 
-        <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
-        <script src="../assets/js/main.js"></script>
-
-        <!-- Events page specific JS — filter functionality -->
-        <script>
-            // Filter buttons
-            const filterBtns = document.querySelectorAll('.filter-btn');
-            const eventCards = document.querySelectorAll('.event-list-card, .event-featured, .event-compact-card');
-
-            filterBtns.forEach(btn => {
-            btn.addEventListener('click', () => {
-                // Update active button
-                filterBtns.forEach(b => b.classList.remove('active'));
-                btn.classList.add('active');
-
-                const filter = btn.dataset.filter;
-
-                // Show/hide event cards
-                eventCards.forEach(card => {
-                const category = card.dataset.category;
-                if (filter === 'all' || category === filter) {
-                    card.style.display = '';
-                    card.style.opacity = '1';
-                } else {
-                    card.style.display = 'none';
-                }
-                });
-            });
-            });
-        </script>
-
-</body>
-</html>
+        </body>
+        </html>
