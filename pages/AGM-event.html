@@ -153,6 +153,14 @@
     /* ===================== END: COPY THIS <style> BLOCK ===================== */
 
     /* AGM additions */
+    #agm-update .pu-team.pu-lead-team { grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); }
+    #agm-update .pu-lead-team .pu-role { display: block; margin-bottom: 6px; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #C9A84C; }
+    #agm-update .pu-lead-team li { border-color: #C9A84C; }
+    #agm-update .pu-depts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 12px; margin-top: 12px; }
+    #agm-update .pu-dept { min-width: 0; padding: 24px; background: #151515; border: 1px solid #2A2A2A; border-radius: 10px; }
+    #agm-update .pu-dept h3 { margin: 0 0 12px; font-family: 'Playfair Display', Georgia, serif; font-size: 20px; font-weight: 700; color: #C9A84C; }
+    #agm-update .pu-dept ul { margin: 0; padding: 0; list-style: none; }
+    #agm-update .pu-dept li { padding: 10px 0; border-top: 1px solid #2A2A2A; color: #FFFFFF; overflow-wrap: anywhere; }
     #agm-update .pu-team { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }
     #agm-update .pu-team li { margin: 0; padding: 16px 20px; background: #151515; border: 1px solid #2A2A2A; border-radius: 10px; font-size: 16px; font-weight: 500; color: #FFFFFF; overflow-wrap: anywhere; }
     @media (max-width: 768px) { #agm-update .pu-handover .pu-medal--gold { order: 0; } }
@@ -268,28 +276,55 @@
                 <div class="pu-wrap" style="margin-top: 72px;" data-aos="fade-up">
                     <div class="pu-eyebrow"><span class="pu-eyebrow-text">&#9670; IoTeams V4</span></div>
                     <h2 class="pu-h2">The team behind <em>this chapter</em></h2>
-                    <ul class="pu-team">
-                        <li>Ahmad Ammar Najmi bin Najmuddin</li>
-                        <li>Danial Harith bin Mohd Sukeri</li>
-                        <li>Farish Iskandar Bin Kamal Bashah</li>
-                        <li>Hannah Maisarah binti Mohammad Hassan</li>
-                        <li>Luqman Azhad Bin Nazrulhisam</li>
-                        <li>Muhammad Afham bin Anuar</li>
-                        <li>Muhammad Ammar Amsyar bin Mohd Azhar</li>
-                        <li>Muhammad Dinie Humaidi bin Mohd Wardi</li>
-                        <li>Muhammad Faizul Isyraf bin Md Nazri</li>
-                        <li>Muhammad Mukhrizq Wafiq bin Mohd Masri</li>
-                        <li>Nor Amanina binti Zeham</li>
-                        <li>Rabi'atul Adawiyah binti Mohd Nazri</li>
-                        <li>Muhammad Farees bin Afandi</li>
-                        <li>Waiz Wajdi bin Mahamad Yazid</li>
-                        <li>Wan Anas Abrar bin Wan Ahmad Nazri</li>
-                        <li>Wan Muhammad Haziq Nur Iman bin Wan Mohd Azman</li>
-                        <li>Wan Shafiq Aiman bin Wan Anuar</li>
-                        <li>Muhammad Faris Fitrey Bin Zukarnihasan</li>
-                        <li>Wan Zul ‘Irfan bin Wan Zulkifli</li>
-                        <li>Mohammad Fateh Bin Jazlan</li>
+                    <ul class="pu-team pu-lead-team">
+                        <li><span class="pu-role">President</span>Wan Zul ‘Irfan bin Wan Zulkifli</li>
+                        <li><span class="pu-role">Vice President</span>Rabi'atul Adawiyah binti Mohd Nazri</li>
+                        <li><span class="pu-role">Secretary</span>Hannah Maisarah binti Mohammad Hassan</li>
+                        <li><span class="pu-role">Treasurer</span>Muhammad Faizul Isyraf bin Md Nazri</li>
                     </ul>
+                    <div class="pu-depts">
+                        <div class="pu-dept">
+                            <h3>Training &amp; Leadership</h3>
+                            <ul>
+                                <li>Luqman Azhad bin Nazrulhisam</li>
+                                <li>Nor Amanina binti Zeham</li>
+                                <li>Muhammad Faris Fitrey bin Zukarnihasan</li>
+                                <li>Muhammad Afham bin Anuar</li>
+                            </ul>
+                        </div>
+                        <div class="pu-dept">
+                            <h3>Logistic</h3>
+                            <ul>
+                                <li>Wan Muhammad Haziq Nur Iman bin Wan Mohd Azman</li>
+                                <li>Muhammad Ammar Amsyar bin Mohd Azhar</li>
+                                <li>Muhammad Mukhrizq Wafiq bin Mohd Masri</li>
+                                <li>Ahmad Ammar Najmi bin Najmuddin</li>
+                            </ul>
+                        </div>
+                        <div class="pu-dept">
+                            <h3>Multimedia</h3>
+                            <ul>
+                                <li>Wan Shafiq Aiman bin Wan Anuar</li>
+                                <li>Waiz Wajdi bin Mahamad Yazid</li>
+                                <li>Wan Anas Abrar bin Wan Ahmad Nazri</li>
+                                <li>Mohammad Fateh bin Jazlan</li>
+                            </ul>
+                        </div>
+                        <div class="pu-dept">
+                            <h3>Web Developer</h3>
+                            <ul>
+                                <li>Muhammad Farees bin Afandi</li>
+                                <li>Muhammad Dinie Humaidi bin Mohd Wardi</li>
+                            </ul>
+                        </div>
+                        <div class="pu-dept">
+                            <h3>Also in V4</h3>
+                            <ul>
+                                <li>Danial Harith bin Mohd Sukeri</li>
+                                <li>Farish Iskandar bin Kamal Bashah</li>
+                            </ul>
+                        </div>
+                    </div>
                 </div>
 
                 <div class="pu-wrap" style="margin-top: 72px;" data-aos="fade-up">
