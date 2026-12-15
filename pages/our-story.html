@@ -1041,221 +1041,113 @@
     -->
 
     <!--v5-->
-    <div class="org-category" data-aos="fade-up">
-      <div class="org-category-header">
-        <span class="org-category-badge">Presidential</span>
-        <div class="org-category-line"></div>
-      </div>
-      <div class="org-grid org-grid-leads">
+<!-- ===================== START: V5 LINE-UP (replaces the old org-category blocks) ===================== -->
+<style>
+#v5-lineup, #v5-lineup *, #v5-lineup *::before, #v5-lineup *::after { box-sizing: border-box; }
+#v5-lineup { padding: 24px 0 8px; font-family: 'DM Sans', system-ui, sans-serif; color: #F2F2F2; }
+#v5-lineup .lu-stats { display: flex; flex-wrap: wrap; gap: 12px 48px; margin: 0 0 56px; padding: 20px 0; list-style: none; border-top: 1px solid #2A2A2A; border-bottom: 1px solid #2A2A2A; }
+#v5-lineup .lu-stats b { display: block; font-family: 'Playfair Display', Georgia, serif; font-size: 36px; line-height: 1; color: #C9A84C; }
+#v5-lineup .lu-stats span { font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #B5B5B5; }
+#v5-lineup .lu-group { margin-bottom: 64px; }
+#v5-lineup .lu-head { display: flex; align-items: center; gap: 14px; margin-bottom: 28px; }
+#v5-lineup .lu-badge { padding: 6px 14px; background: #C9A84C; color: #0A0A0A; font-family: 'Space Mono', monospace; font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
+#v5-lineup .lu-count { font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #B5B5B5; }
+#v5-lineup .lu-line { flex: 1; height: 1px; background: #3a3320; }
+#v5-lineup .lu-grid { display: grid; gap: 24px 20px; }
+#v5-lineup .lu-core { grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr)); }
+#v5-lineup .lu-sm { grid-template-columns: repeat(auto-fill, minmax(min(176px, 100%), 1fr)); }
+#v5-lineup .lu-card { min-width: 0; }
+#v5-lineup .lu-img { position: relative; aspect-ratio: 3 / 4; overflow: hidden; border-radius: 12px; border: 1px solid #3a3320; background: linear-gradient(160deg, #2b2410, #121212); transition: border-color .25s, transform .25s; }
+#v5-lineup .lu-img img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center top; }
+#v5-lineup .lu-sil { position: absolute; inset: 0; display: grid; place-items: center; }
+#v5-lineup .lu-sil svg { fill: none; stroke: #C9A84C; stroke-width: 1; opacity: .6; }
+#v5-lineup .lu-card:hover .lu-img { border-color: #C9A84C; transform: translateY(-4px); }
+#v5-lineup .lu-body { padding-top: 14px; }
+#v5-lineup .lu-body h3 { margin: 0; font-family: 'Playfair Display', Georgia, serif; font-size: 22px; font-weight: 700; line-height: 1.2; color: #FFFFFF; }
+#v5-lineup .lu-sm .lu-body h3 { font-size: 19px; }
+#v5-lineup .lu-role { display: block; margin-top: 4px; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #C9A84C; }
+#v5-lineup .lu-dept { display: block; margin-bottom: 6px; font-size: 13px; color: #B5B5B5; }
+@media (max-width: 640px) { #v5-lineup .lu-core, #v5-lineup .lu-sm { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 14px; } #v5-lineup .lu-body h3, #v5-lineup .lu-sm .lu-body h3 { font-size: 18px; } #v5-lineup .lu-group { margin-bottom: 48px; } #v5-lineup .lu-head { flex-wrap: wrap; } #v5-lineup .lu-line { display: none; } }
+@media (hover: none) { #v5-lineup .lu-card:hover .lu-img { transform: none; } }
+</style>
+<div id="v5-lineup">
+    <ul class="lu-stats">
+        <li><b>13</b><span>Members</span></li>
+        <li><b>6</b><span>Departments</span></li>
+        <li><b>V5</b><span>Tenure 2027</span></li>
+    </ul>
 
-        <div class="org-card">
-          <div class="org-card-img">
-            <img src="https://zxfinszfbnmatwamahyf.supabase.co/storage/v1/object/public/ioteams-media/gallery/V5_photo/gambar%20qaid.jpg "
-                 alt="qaid"
-                 loading="lazy">
-          </div>
-          <div class="org-card-body">
-            <h6>qaid</h6>
-            <span>President</span>
-          </div>
+    <div class="lu-group" data-aos="fade-up">
+        <div class="lu-head"><span class="lu-badge">Core committee</span><span class="lu-count">President &middot; Vice President &middot; Secretary &middot; Treasurer</span><div class="lu-line"></div></div>
+        <div class="lu-grid lu-core">
+            <div class="lu-card">
+                <div class="lu-img"><img src="https://zxfinszfbnmatwamahyf.supabase.co/storage/v1/object/public/ioteams-media/gallery/V5_photo/gambar%20qaid.jpg" alt="Qaid" loading="lazy"></div>
+                <div class="lu-body"><h3>Qaid</h3><span class="lu-role">President</span></div>
+            </div>
+            <div class="lu-card">
+                <div class="lu-img"><img src="https://zxfinszfbnmatwamahyf.supabase.co/storage/v1/object/public/ioteams-media/gallery/V5_photo/gambar%20auni.jpg" alt="Auni" loading="lazy"></div>
+                <div class="lu-body"><h3>Auni</h3><span class="lu-role">Vice President</span></div>
+            </div>
+            <div class="lu-card">
+                <div class="lu-img"><img src="https://zxfinszfbnmatwamahyf.supabase.co/storage/v1/object/public/ioteams-media/gallery/V5_photo/gambar%20qaisara.jpg" alt="Qaisara" loading="lazy"></div>
+                <div class="lu-body"><h3>Qaisara</h3><span class="lu-role">Secretary</span></div>
+            </div>
+            <div class="lu-card">
+                <div class="lu-img"><img src="https://zxfinszfbnmatwamahyf.supabase.co/storage/v1/object/public/ioteams-media/gallery/V5_photo/gambar%20mukhlis.jpg" alt="Mukhlis" loading="lazy"></div>
+                <div class="lu-body"><h3>Mukhlis</h3><span class="lu-role">Treasurer</span></div>
+            </div>
         </div>
-
-        <div class="org-card">
-          <div class="org-card-img">
-            <img src=" https://zxfinszfbnmatwamahyf.supabase.co/storage/v1/object/public/ioteams-media/gallery/V5_photo/gambar%20auni.jpg"
-                 alt="auni"
-                 loading="lazy">
-          </div>
-          <div class="org-card-body">
-            <h6>auni</h6>
-            <span>Vice President</span>
-          </div>
-        </div>
-
-      </div>
     </div>
 
-    <div class="org-category" data-aos="fade-up">
-      <div class="org-category-header">
-        <span class="org-category-badge">Secretaries</span>
-        <div class="org-category-line"></div>
-      </div>
-      <div class="org-grid">
-
-        <div class="org-card">
-          <div class="org-card-img">
-            <img src="https://zxfinszfbnmatwamahyf.supabase.co/storage/v1/object/public/ioteams-media/gallery/V5_photo/gambar%20qaisara.jpg"
-                 alt="qaisara"
-                 loading="lazy">
-          </div>
-          <div class="org-card-body">
-            <h6>Qaisara</h6>
-            <span>Secretary</span>
-          </div>
+    <div class="lu-group" data-aos="fade-up">
+        <div class="lu-head"><span class="lu-badge">Department leads</span><span class="lu-count">Multimedia &middot; Web &middot; Logistics &middot; Training</span><div class="lu-line"></div></div>
+        <div class="lu-grid lu-sm">
+            <div class="lu-card">
+                <div class="lu-img"><img src="https://zxfinszfbnmatwamahyf.supabase.co/storage/v1/object/public/ioteams-media/gallery/V5_photo/gambar%20ain.jpg" alt="Ain" loading="lazy"></div>
+                <div class="lu-body"><span class="lu-dept">Multimedia</span><h3>Ain</h3><span class="lu-role">Head Multimedia</span></div>
+            </div>
+            <div class="lu-card">
+                <div class="lu-img"><img src="https://zxfinszfbnmatwamahyf.supabase.co/storage/v1/object/public/ioteams-media/gallery/V5_photo/gambar%20ainin.JPG" alt="Ainin" loading="lazy"></div>
+                <div class="lu-body"><span class="lu-dept">Web Developer</span><h3>Ainin</h3><span class="lu-role">Developer</span></div>
+            </div>
+            <div class="lu-card">
+                <div class="lu-img"><img src="https://zxfinszfbnmatwamahyf.supabase.co/storage/v1/object/public/ioteams-media/gallery/V5_photo/gambar%20nabil.jpg" alt="Nabil" loading="lazy"></div>
+                <div class="lu-body"><span class="lu-dept">Logistics</span><h3>Nabil</h3><span class="lu-role">Head Logistic</span></div>
+            </div>
+            <div class="lu-card">
+                <div class="lu-img"><img src="https://zxfinszfbnmatwamahyf.supabase.co/storage/v1/object/public/ioteams-media/gallery/V5_photo/gambar%20syahiran.jpg" alt="Syahiran" loading="lazy"></div>
+                <div class="lu-body"><span class="lu-dept">Training &amp; Leadership</span><h3>Syahiran</h3><span class="lu-role">Head Trainer</span></div>
+            </div>
+            <div class="lu-card">
+                <div class="lu-img"><span class="lu-sil"><svg width="64" height="64" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4 4-6 8-6s8 2 8 6"></path></svg></span><!-- TODO: add Farouq's photo here --></div>
+                <div class="lu-body"><span class="lu-dept">Training &amp; Leadership</span><h3>Farouq</h3><span class="lu-role">Head Trainer</span></div>
+            </div>
         </div>
-
-        <div class="org-card">
-          <div class="org-card-img">
-            <img src="https://zxfinszfbnmatwamahyf.supabase.co/storage/v1/object/public/ioteams-media/gallery/V5_photo/gambar%20mukhlis.jpg"
-                 alt="Mukhlis"
-                 loading="lazy">
-          </div>
-          <div class="org-card-body">
-            <h6>Mukhlis</h6>
-            <span>Treasurer</span>
-          </div>
-        </div>
-
-      </div>
     </div>
 
-    <div class="org-category" data-aos="fade-up">
-      <div class="org-category-header">
-        <span class="org-category-badge">Multimedia</span>
-        <div class="org-category-line"></div>
-      </div>
-      <div class="org-grid">
-
-        <div class="org-card">
-          <div class="org-card-img">
-            <img src="https://zxfinszfbnmatwamahyf.supabase.co/storage/v1/object/public/ioteams-media/gallery/V5_photo/gambar%20ain.jpg"
-                 alt="ain"
-                 loading="lazy">
-          </div>
-          <div class="org-card-body">
-            <h6>ain</h6>
-            <span>Head Multimedia</span>
-          </div>
+    <div class="lu-group" data-aos="fade-up">
+        <div class="lu-head"><span class="lu-badge">Trainers</span><span class="lu-count">Training &amp; Leadership</span><div class="lu-line"></div></div>
+        <div class="lu-grid lu-sm">
+            <div class="lu-card">
+                <div class="lu-img"><img src="https://zxfinszfbnmatwamahyf.supabase.co/storage/v1/object/public/ioteams-media/gallery/V5_photo/gambar%20alya.jpg" alt="Alya" loading="lazy"></div>
+                <div class="lu-body"><h3>Alya</h3><span class="lu-role">Trainer</span></div>
+            </div>
+            <div class="lu-card">
+                <div class="lu-img"><img src="https://zxfinszfbnmatwamahyf.supabase.co/storage/v1/object/public/ioteams-media/gallery/V5_photo/gambar%20nisa.jpg" alt="Nisa" loading="lazy"></div>
+                <div class="lu-body"><h3>Nisa</h3><span class="lu-role">Trainer</span></div>
+            </div>
+            <div class="lu-card">
+                <div class="lu-img"><img src="https://zxfinszfbnmatwamahyf.supabase.co/storage/v1/object/public/ioteams-media/gallery/V5_photo/gambar%20insyirah.jpg" alt="Insyirah" loading="lazy"></div>
+                <div class="lu-body"><h3>Insyirah</h3><span class="lu-role">Trainer</span></div>
+            </div>
+            <div class="lu-card">
+                <div class="lu-img"><img src="https://zxfinszfbnmatwamahyf.supabase.co/storage/v1/object/public/ioteams-media/gallery/V5_photo/gambar%20zuriati.jpg" alt="Zuriati" loading="lazy"></div>
+                <div class="lu-body"><h3>Zuriati</h3><span class="lu-role">Trainer</span></div>
+            </div>
         </div>
-
-      </div>
     </div>
-
-    <div class="org-category" data-aos="fade-up">
-      <div class="org-category-header">
-        <span class="org-category-badge">Web Developer</span>
-        <div class="org-category-line"></div>
-      </div>
-      <div class="org-grid">
-
-        <div class="org-card">
-          <div class="org-card-img">
-            <img src=" https://zxfinszfbnmatwamahyf.supabase.co/storage/v1/object/public/ioteams-media/gallery/V5_photo/gambar%20ainin.JPG"
-                 alt="ainin"
-                 loading="lazy">
-          </div>
-          <div class="org-card-body">
-            <h6>ainin</h6>
-            <span>Developer</span>
-          </div>
-        </div>
-
-      </div>
-    </div>
-
-    <div class="org-category" data-aos="fade-up">
-      <div class="org-category-header">
-        <span class="org-category-badge">Logistics</span>
-        <div class="org-category-line"></div>
-      </div>
-      
-      <div class="org-grid">
-        <div class="org-card">
-          <div class="org-card-img">
-            <img src=" https://zxfinszfbnmatwamahyf.supabase.co/storage/v1/object/public/ioteams-media/gallery/V5_photo/gambar%20nabil.jpg"
-                 alt="nabil"
-                 loading="lazy">
-          </div>
-          <div class="org-card-body">
-            <h6>nabil</h6>
-            <span>Head Logistic</span>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="org-category" data-aos="fade-up">
-      <div class="org-category-header">
-        <span class="org-category-badge">Training & Leadership</span>
-        <div class="org-category-line"></div>
-      </div>
-      <div class="org-grid">
-
-        <div class="org-card">
-          <div class="org-card-img">
-            <img src=" https://zxfinszfbnmatwamahyf.supabase.co/storage/v1/object/public/ioteams-media/gallery/V5_photo/gambar%20syahiran.jpg"
-                 alt="syahiran"
-                 loading="lazy">
-          </div>
-          <div class="org-card-body">
-            <h6>syahiran</h6>
-            <span>Head Trainer</span>
-          </div>
-        </div>
-
-        <div class="org-card">
-          <div class="org-card-img">
-            <img src=" "
-                 alt="Farouq"
-                 loading="lazy">
-          </div>
-          <div class="org-card-body">
-            <h6>Farouq</h6>
-            <span>Head Trainer</span>
-          </div>
-        </div>
-
-        <div class="org-card">
-          <div class="org-card-img">
-            <img src=" https://zxfinszfbnmatwamahyf.supabase.co/storage/v1/object/public/ioteams-media/gallery/V5_photo/gambar%20alya.jpg"
-                 alt="alya"
-                 loading="lazy">
-          </div>
-          <div class="org-card-body">
-            <h6>alya</h6>
-            <span>Trainer</span>
-          </div>
-        </div>
-
-        <div class="org-card">
-          <div class="org-card-img">
-            <img src=" https://zxfinszfbnmatwamahyf.supabase.co/storage/v1/object/public/ioteams-media/gallery/V5_photo/gambar%20nisa.jpg"
-                 alt="nisa"
-                 loading="lazy">
-          </div>
-          <div class="org-card-body">
-            <h6>nisa</h6>
-            <span>Trainer</span>
-          </div>
-        </div>
-
-        <div class="org-card">
-          <div class="org-card-img">
-            <img src="https://zxfinszfbnmatwamahyf.supabase.co/storage/v1/object/public/ioteams-media/gallery/V5_photo/gambar%20insyirah.jpg "
-                 alt="insyirah"
-                 loading="lazy">
-          </div>
-          <div class="org-card-body">
-            <h6>insyirah</h6>
-            <span>Trainer</span>
-          </div>
-        </div>
-
-         <div class="org-card">
-          <div class="org-card-img">
-            <img src="https://zxfinszfbnmatwamahyf.supabase.co/storage/v1/object/public/ioteams-media/gallery/V5_photo/gambar%20zuriati.jpg"
-                 alt="zuriati"
-                 loading="lazy">
-          </div>
-          <div class="org-card-body">
-            <h6>zuriati</h6>
-            <span>Trainer</span>
-          </div>
-        </div>
-
-      </div>
-    </div>
-
+</div>
+<!-- ===================== END: V5 LINE-UP ===================== -->
 
   </div>
 </section>
