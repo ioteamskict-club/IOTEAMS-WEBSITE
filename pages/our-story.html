@@ -1069,12 +1069,47 @@
 #v5-lineup .lu-dept { display: block; margin-bottom: 6px; font-size: 13px; color: #B5B5B5; }
 @media (max-width: 640px) { #v5-lineup .lu-core, #v5-lineup .lu-sm { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 14px; } #v5-lineup .lu-body h3, #v5-lineup .lu-sm .lu-body h3 { font-size: 18px; } #v5-lineup .lu-group { margin-bottom: 48px; } #v5-lineup .lu-head { flex-wrap: wrap; } #v5-lineup .lu-line { display: none; } }
 @media (hover: none) { #v5-lineup .lu-card:hover .lu-img { transform: none; } }
+/* ---- V5 line-up upgrade: richer intro + card polish ---- */
+#v5-lineup .lu-intro { margin-bottom: 64px; }
+#v5-lineup .lu-intro-top { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 32px 48px; margin-bottom: 36px; }
+#v5-lineup .lu-intro-text { flex: 1 1 440px; max-width: 680px; }
+#v5-lineup .lu-kicker { font-family: 'Space Mono', monospace; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #C9A84C; }
+#v5-lineup .lu-intro h2 { margin: 12px 0 16px; font-family: 'Playfair Display', Georgia, serif; font-weight: 700; font-size: clamp(32px, 4.2vw, 52px); line-height: 1.1; color: #FFFFFF; }
+#v5-lineup .lu-intro h2 em { font-style: italic; color: #C9A84C; }
+#v5-lineup .lu-intro p { margin: 0; font-size: 17px; line-height: 1.7; color: #B5B5B5; }
+#v5-lineup .lu-motto { flex: 0 1 340px; margin: 0; padding: 22px 26px; border-left: 3px solid #C9A84C; background: #151515; font-family: 'Playfair Display', Georgia, serif; font-style: italic; font-size: 22px; line-height: 1.35; color: #C9A84C; }
+#v5-lineup .lu-statgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; margin: 0; padding: 0; list-style: none; }
+#v5-lineup .lu-statgrid li { display: flex; align-items: center; gap: 16px; min-width: 0; padding: 20px 22px; background: linear-gradient(160deg, #17140a, #111111); border: 1px solid #3a3320; border-radius: 12px; }
+#v5-lineup .lu-ico { flex: none; width: 48px; height: 48px; display: grid; place-items: center; border-radius: 50%; background: #C9A84C; color: #0A0A0A; }
+#v5-lineup .lu-statgrid b { display: block; font-family: 'Playfair Display', Georgia, serif; font-size: 30px; line-height: 1.1; color: #FFFFFF; }
+#v5-lineup .lu-statgrid span:not(.lu-ico) { font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #B5B5B5; }
+/* side-by-side intro: text left, stat cards right */
+#v5-lineup .lu-intro h2 { font-size: clamp(30px, 3.5vw, 42px); }
+#v5-lineup .lu-statgrid b { font-size: 26px; white-space: nowrap; }
+#v5-lineup .lu-intro { display: flex; flex-wrap: wrap; align-items: center; gap: 36px 56px; }
+#v5-lineup .lu-intro-top { flex: 1 1 440px; min-width: 0; flex-direction: column; align-items: flex-start; justify-content: flex-start; gap: 28px; margin-bottom: 0; }
+#v5-lineup .lu-intro-text { flex: none; max-width: none; }
+#v5-lineup .lu-motto { flex: none; max-width: 460px; }
+#v5-lineup .lu-statgrid { flex: 1 1 400px; min-width: 0; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 640px) { #v5-lineup .lu-motto { font-size: 19px; } #v5-lineup .lu-statgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); } #v5-lineup .lu-statgrid li { flex-direction: column; align-items: flex-start; gap: 10px; padding: 16px; } }
 </style>
 <div id="v5-lineup">
-    <ul class="lu-stats">
-        <li><b>14</b><span>Members</span></li>
-        <li><b>V5</b><span>Tenure 2027</span></li>
-    </ul>
+<header class="lu-intro">
+        <div class="lu-intro-top">
+            <div class="lu-intro-text">
+                <span class="lu-kicker">&#9670; Meet the new tenure</span>
+                <h2>IoTeams V5 <em>Tenure 2027</em></h2>
+                <p>Meet the leaders, department heads and trainers of the IoTeams V5 committee, the team guiding our community, projects and events through 2027.</p>
+            </div>
+            <blockquote class="lu-motto">Forged in Process, Defined by Legacy.</blockquote>
+        </div>
+        <ul class="lu-statgrid">
+            <li><span class="lu-ico"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" style="fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"><circle cx="9" cy="8" r="3.5"></circle><path d="M2.5 20c0-3.5 3-5.5 6.5-5.5s6.5 2 6.5 5.5"></path><path d="M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.8c2.2.7 3.5 2.4 3.5 5.2"></path></svg></span><div><b>14</b><span>Members</span></div></li>
+            <li><span class="lu-ico"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" style="fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect></svg></span><div><b>6</b><span>Departments</span></div></li>
+            <li><span class="lu-ico"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" style="fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg></span><div><b>2027</b><span>Tenure</span></div></li>
+            <li><span class="lu-ico"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" style="fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"><path d="M5 21V4M5 4h12l-2 4 2 4H5"></path></svg></span><div><b>V5</b><span>Committee</span></div></li>
+        </ul>
+    </header>
 
     <div class="lu-group" data-aos="fade-up">
         <div class="lu-head"><span class="lu-badge">Core committee</span><span class="lu-count">President &middot; Vice President &middot; Secretary &middot; Treasurer</span><div class="lu-line"></div></div>
